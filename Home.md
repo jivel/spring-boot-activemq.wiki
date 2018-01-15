@@ -2,6 +2,8 @@ Welcome to the spring-boot-activemq wiki!
 
 **1.** Install Apache ActiveMQ(you can make use of ActiveMQ embedded).
 
+[Getting Started](http://activemq.apache.org/getting-started.html)
+
 **2.** Start ActiveMQ
 
 ![Start ActiveMQ](https://github.com/jivel/spring-boot-activemq/blob/master/images/1.-%20Start.png)
