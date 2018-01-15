@@ -12,3 +12,13 @@ Welcome to the spring-boot-activemq wiki!
 
 4. Start Spring Boot Application
 
+5.- See the scheduled panel
+
+[scheduled](http://127.0.0.1:8161/admin/scheduled.jsp)
+![scheduled](https://github.com/jivel/spring-boot-activemq/blob/master/images/4.-%20See%20the%20scheduled%20panel.png)
+
+6.- See the queue panel. After the time in milliseconds, configured; that  message will be delivered by the broker
+
+[Queues](http://127.0.0.1:8161/admin/queues.jsp)
+
+![Queues](https://github.com/jivel/spring-boot-activemq/blob/master/images/5.-%20See%20the%20queue%20panel.png)
